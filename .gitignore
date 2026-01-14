@@ -1,0 +1,33 @@
+# Output files
+output_*.md
+output_*.json
+output_*.png
+output_*.jpg
+output_*.jpeg
+output_*.mp4
+output_*.npy
+
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
